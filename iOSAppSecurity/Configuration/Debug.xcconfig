@@ -1,0 +1,3 @@
+
+API_BASE_URL = "https://debug-api.example.com"
+APP_ENVIRONMENT = Debug
